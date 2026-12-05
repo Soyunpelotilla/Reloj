@@ -18,12 +18,6 @@ jobs:
           distribution: 'temurin'
           java-version: '17'
 
-      - name: Install Android SDK build-tools
-        uses: android-actions/setup-android@v3
-        with:
-          api-level: 35
-          build-tools-version: '35.0.0'
-
       - name: Install apktool
         run: |
           sudo apt-get update
