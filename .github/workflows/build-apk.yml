@@ -18,14 +18,20 @@ jobs:
           distribution: 'temurin'
           java-version: '17'
 
+      - name: Install Android SDK build-tools
+        uses: android-actions/setup-android@v3
+        with:
+          api-level: 35
+          build-tools-version: '35.0.0'
+
       - name: Install apktool
         run: |
           sudo apt-get update
           sudo apt-get install -y apktool
 
-      - name: Build APK
+      - name: Build APK with aapt2
         run: |
-          apktool b . -o reloj-mod.apk
+          apktool b . -o reloj-mod.apk --use-aapt2
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
