@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    android:background="@color/black"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout
+        android:orientation="vertical"
+        android:id="@id/rootBottomSheet"
+        android:focusable="true"
+        android:clickable="true"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:minHeight="300.0dip">
+        <RelativeLayout
+            android:id="@id/rootChooseImage"
+            android:background="@drawable/bg_radius_top"
+            android:layout_width="fill_parent"
+            android:layout_height="fill_parent">
+            <TextView
+                android:textSize="@dimen/_13ssp"
+                android:textColor="@color/main_color"
+                android:gravity="center"
+                android:id="@id/tvCancel"
+                android:layout_width="wrap_content"
+                android:layout_height="@dimen/_40sdp"
+                android:text="@string/cancel2"
+                android:fontFamily="@font/font"
+                android:layout_marginStart="@dimen/_15sdp" />
+            <TextView
+                android:textSize="@dimen/_13ssp"
+                android:textColor="@color/main_color"
+                android:gravity="center"
+                android:id="@id/tvOk"
+                android:layout_width="wrap_content"
+                android:layout_height="@dimen/_40sdp"
+                android:text="@string/save"
+                android:fontFamily="@font/font"
+                android:layout_marginEnd="19.0dip"
+                android:layout_alignParentEnd="true" />
+            <TextView
+                android:textSize="@dimen/_13ssp"
+                android:textColor="@color/main_color"
+                android:ellipsize="end"
+                android:gravity="center"
+                android:layout_width="@dimen/_130sdp"
+                android:layout_height="@dimen/_40sdp"
+                android:text="@string/select_file"
+                android:maxLines="1"
+                android:layout_centerHorizontal="true"
+                android:fontFamily="@font/font"
+                android:layout_marginEnd="@dimen/_15sdp" />
+            <TextView
+                android:textSize="@dimen/_14ssp"
+                android:textColor="@color/main_color"
+                android:id="@id/tvLoading"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_60sdp"
+                android:text="@string/load"
+                android:layout_centerHorizontal="true" />
+            <androidx.recyclerview.widget.RecyclerView
+                android:scrollbarSize="3.0dip"
+                android:scrollbarThumbVertical="@drawable/thumb"
+                android:id="@id/rvChooseImage"
+                android:scrollbars="vertical"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/tvCancel"
+                android:overScrollMode="ifContentScrolls" />
+        </RelativeLayout>
+    </RelativeLayout>
+</RelativeLayout>

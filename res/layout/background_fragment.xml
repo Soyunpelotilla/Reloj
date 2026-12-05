@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView
+        android:id="@id/lock_screen"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:scaleType="centerCrop" />
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/bg0"
+        android:background="#f2232222"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent">
+        <RelativeLayout
+            android:background="#00ffffff"
+            android:layout_width="fill_parent"
+            android:layout_height="@dimen/_42sdp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+            <ImageView
+                android:id="@id/img_back_mode3"
+                android:padding="@dimen/_1sdp"
+                android:layout_width="@dimen/_22ssp"
+                android:layout_height="@dimen/_22ssp"
+                android:src="@drawable/ic_arrow_back"
+                android:layout_centerVertical="true"
+                android:layout_marginStart="@dimen/_5sdp" />
+            <TextView
+                android:textSize="@dimen/_14ssp"
+                android:textColor="#ffd5942f"
+                android:gravity="center_vertical"
+                android:id="@id/back_mode3"
+                android:layout_width="wrap_content"
+                android:layout_height="fill_parent"
+                android:text="@string/back"
+                android:layout_centerVertical="true"
+                android:fontFamily="@font/font"
+                android:layout_toEndOf="@id/img_back_mode3" />
+        </RelativeLayout>
+        <TextView
+            android:textSize="@dimen/_55ssp"
+            android:textColor="#ffffffff"
+            android:id="@id/time_now"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_40sdp"
+            android:text="09:16"
+            android:fontFamily="@font/font"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+        <TextView
+            android:textSize="@dimen/_15ssp"
+            android:textColor="#ffffffff"
+            android:id="@id/date_now"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_5sdp"
+            android:text="Thursday, Apri 9"
+            android:fontFamily="@font/font"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/time_now" />
+        <TextView
+            android:textSize="@dimen/_20ssp"
+            android:textColor="#ffffffff"
+            android:ellipsize="end"
+            android:id="@id/label"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/_30sdp"
+            android:text="Alarm"
+            android:maxLines="3"
+            android:fontFamily="@font/font"
+            android:layout_marginStart="@dimen/_15sdp"
+            android:layout_marginEnd="@dimen/_15sdp"
+            app:layout_constraintBottom_toTopOf="@id/btn_snooze"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent" />
+        <RelativeLayout
+            android:id="@id/question"
+            android:visibility="gone"
+            android:layout_width="fill_parent"
+            android:layout_height="0.0dip"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/date_now">
+            <TextView
+                android:textSize="@dimen/_20ssp"
+                android:textColor="#ffffffff"
+                android:id="@id/tv_question"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_20sdp"
+                android:text="30+15-2="
+                android:layout_centerHorizontal="true" />
+            <EditText
+                android:textColor="#ffffffff"
+                android:textColorHint="#ffb8b1b1"
+                android:gravity="center"
+                android:id="@id/edt_result"
+                android:background="@drawable/round_bg_edittxxx"
+                android:layout_width="fill_parent"
+                android:layout_height="@dimen/_40sdp"
+                android:layout_marginLeft="@dimen/_30sdp"
+                android:layout_marginTop="@dimen/_50sdp"
+                android:layout_marginRight="@dimen/_30sdp"
+                android:hint="Result"
+                android:cursorVisible="true"
+                android:maxLength="2"
+                android:layout_centerHorizontal="true"
+                android:inputType="number"
+                android:layout_marginHorizontal="@dimen/_30sdp" />
+            <Button
+                android:textColor="#ffffffff"
+                android:id="@id/btn_ok_math"
+                android:background="@drawable/buttton_snooze"
+                android:layout_width="@dimen/_80sdp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_110sdp"
+                android:text="Ok"
+                android:layout_centerHorizontal="true" />
+        </RelativeLayout>
+        <Button
+            android:textSize="@dimen/_14ssp"
+            android:textColor="#ffffffff"
+            android:gravity="center"
+            android:id="@id/btn_snooze"
+            android:background="@drawable/buttton_snooze"
+            android:layout_width="@dimen/_140sdp"
+            android:layout_height="@dimen/_45ssp"
+            android:text="@string/snooze2"
+            android:textAllCaps="false"
+            android:fontFamily="@font/font"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+        <TextView
+            android:textSize="@dimen/_12ssp"
+            android:textColor="#ffffffff"
+            android:id="@id/time_snooze"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_5sdp"
+            android:text="Snooze after 10 minutes"
+            android:fontFamily="@font/font"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/btn_snooze" />
+        <RadioGroup
+            android:gravity="center"
+            android:orientation="horizontal"
+            android:layout_width="fill_parent"
+            android:layout_height="@dimen/_40sdp"
+            android:layout_marginBottom="@dimen/_20sdp"
+            app:layout_constraintBottom_toTopOf="@id/btn_stop">
+            <RadioButton
+                android:textSize="@dimen/_8ssp"
+                android:textColor="#ffffffff"
+                android:gravity="center"
+                android:id="@id/bg6"
+                android:background="@drawable/onoff_bg6"
+                android:layout_width="@dimen/_35sdp"
+                android:layout_height="@dimen/_35sdp"
+                android:button="@null"
+                android:text="Photo"
+                android:layout_marginEnd="@dimen/_5sdp" />
+            <RadioButton
+                android:textSize="@dimen/_8ssp"
+                android:textColor="#ffffffff"
+                android:gravity="center"
+                android:id="@id/bg1"
+                android:background="@drawable/onoff_bg6"
+                android:layout_width="@dimen/_35sdp"
+                android:layout_height="@dimen/_35sdp"
+                android:button="@null"
+                android:layout_marginEnd="@dimen/_5sdp" />
+            <RadioButton
+                android:id="@id/bg2"
+                android:background="@drawable/onoff_bg2"
+                android:layout_width="@dimen/_35sdp"
+                android:layout_height="@dimen/_35sdp"
+                android:button="@null"
+                android:layout_marginEnd="@dimen/_5sdp" />
+            <RadioButton
+                android:id="@id/bg3"
+                android:background="@drawable/onoff_bg3"
+                android:layout_width="@dimen/_35sdp"
+                android:layout_height="@dimen/_35sdp"
+                android:button="@null"
+                android:layout_marginEnd="@dimen/_5sdp" />
+            <RadioButton
+                android:id="@id/bg4"
+                android:background="@drawable/onoff_bg4"
+                android:layout_width="@dimen/_35sdp"
+                android:layout_height="@dimen/_35sdp"
+                android:button="@null"
+                android:layout_marginEnd="@dimen/_5sdp" />
+            <RadioButton
+                android:id="@id/bg5"
+                android:background="@drawable/onoff_bg5"
+                android:layout_width="@dimen/_35sdp"
+                android:layout_height="@dimen/_35sdp"
+                android:button="@null"
+                android:layout_marginEnd="@dimen/_5sdp" />
+        </RadioGroup>
+        <Button
+            android:textSize="@dimen/_12ssp"
+            android:textColor="#ffffffff"
+            android:gravity="center"
+            android:id="@id/btn_stop"
+            android:background="@drawable/buttton_stop"
+            android:layout_width="@dimen/_90sdp"
+            android:layout_height="@dimen/_40ssp"
+            android:layout_marginBottom="@dimen/_50sdp"
+            android:text="@string/save2"
+            android:textAllCaps="false"
+            android:fontFamily="@font/font"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</FrameLayout>

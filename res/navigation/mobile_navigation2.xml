@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation
+    android:id="@id/mobile_navigation2"
+    app:startDestination="@id/editAlarm"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <fragment
+        android:label="fragment_edit_alarm"
+        android:name="com.nhstudio.alarmioss.screen.alarm.EditAlarm"
+        android:id="@id/editAlarm">
+        <action
+            android:id="@id/action_editAlarm_to_repeatFragment"
+            app:destination="@id/repeatFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right" />
+        <action
+            android:id="@id/action_editAlarm_to_labelFragment"
+            app:destination="@id/labelFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right" />
+        <action
+            android:id="@id/action_editAlarm_to_snoozeIosFragment"
+            app:destination="@id/snoozeIosFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right" />
+        <action
+            android:id="@id/action_editAlarm_to_soundFragment"
+            app:destination="@id/soundFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right" />
+        <action
+            android:id="@id/action_editAlarm_to_alarm_ios"
+            app:destination="@id/alarm_ios" />
+    </fragment>
+    <fragment
+        android:label="RepeatFragment"
+        android:name="com.nhstudio.alarmioss.screen.alarm.RepeatIosFragment"
+        android:id="@id/repeatFragment" />
+    <fragment
+        android:label="LabelFragment"
+        android:name="com.nhstudio.alarmioss.screen.alarm.LabelFragment"
+        android:id="@id/labelFragment" />
+    <fragment
+        android:label="SnoozeIosFragment"
+        android:name="com.nhstudio.alarmioss.screen.alarm.SnoozeIosFragment"
+        android:id="@id/snoozeIosFragment" />
+    <fragment
+        android:label="SoundFragment"
+        android:name="com.nhstudio.alarmioss.screen.alarm.SoundFragment"
+        android:id="@id/soundFragment" />
+</navigation>

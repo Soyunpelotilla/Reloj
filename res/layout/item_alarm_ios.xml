@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    android:id="@id/alarm_frame_ios"
+    android:background="@drawable/alarm_selecter2"
+    android:focusable="true"
+    android:clickable="true"
+    android:layout_width="fill_parent"
+    android:layout_height="@dimen/_78sdp"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView
+        android:textColor="#ffdf1f11"
+        android:id="@id/tv_delete"
+        android:visibility="gone"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/_4sdp"
+        android:text="@string/swipe_left_to_delete"
+        android:fontFamily="@font/font"
+        android:layout_marginEnd="@dimen/_10sdp"
+        android:layout_alignParentEnd="true" />
+    <FrameLayout
+        android:id="@id/img_edit"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+        <View
+            android:background="#ffffffff"
+            android:layout_width="@dimen/_11sdp"
+            android:layout_height="@dimen/_8sdp"
+            android:layout_marginTop="@dimen/_23sdp"
+            android:layout_marginStart="@dimen/_14sdp" />
+        <ImageView
+            android:layout_width="@dimen/_20sdp"
+            android:layout_height="@dimen/_20sdp"
+            android:layout_marginTop="@dimen/_18sdp"
+            android:src="@drawable/icon_edit"
+            android:layout_marginStart="@dimen/_10sdp" />
+    </FrameLayout>
+    <View
+        android:background="#ff2c2c2e"
+        android:layout_width="fill_parent"
+        android:layout_height="0.5dip"
+        android:layout_alignParentBottom="true"
+        android:layout_marginStart="@dimen/_14sdp" />
+    <View
+        android:id="@id/view_first"
+        android:background="#ff2c2c2e"
+        android:visibility="gone"
+        android:layout_width="fill_parent"
+        android:layout_height="0.5dip"
+        android:layout_marginStart="@dimen/_14sdp" />
+    <TextView
+        android:textSize="@dimen/_12sdp"
+        android:textColor="#ffffffff"
+        android:id="@id/tv_bed"
+        android:visibility="gone"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="BEDTIME"
+        android:layout_centerVertical="true"
+        android:fontFamily="@font/font"
+        android:layout_marginEnd="@dimen/_10sdp"
+        android:layout_toStartOf="@id/alarm_switch_ios" />
+    <com.suke.widget.SwitchButton
+        android:id="@id/alarm_switch_ios"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerVertical="true"
+        android:layout_marginEnd="@dimen/_15sdp"
+        android:layout_alignParentEnd="true"
+        app:sb_background="#ff2b2b2c"
+        app:sb_show_indicator="false"
+        app:sb_uncheck_color="#ff2b2b2c" />
+    <ImageView
+        android:id="@id/more"
+        android:visibility="gone"
+        android:layout_width="@dimen/_6sdp"
+        android:layout_height="@dimen/_12sdp"
+        android:layout_centerVertical="true"
+        android:layout_marginEnd="@dimen/_15sdp"
+        android:layout_alignParentEnd="true" />
+    <TextView
+        android:textSize="@dimen/_36sdp"
+        android:textColor="#ffffffff"
+        android:id="@id/alarm_time_ios"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/_2sdp"
+        android:text="15:32"
+        android:fontFamily="@font/font"
+        android:layout_marginStart="@dimen/_15sdp"
+        android:layout_toEndOf="@id/img_edit" />
+    <TextView
+        android:textSize="@dimen/_16sdp"
+        android:textColor="#ffffffff"
+        android:id="@id/tv_am"
+        android:visibility="gone"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/_22sdp"
+        android:text="AM"
+        android:fontFamily="@font/font"
+        android:layout_toEndOf="@id/alarm_time_ios" />
+    <TextView
+        android:textSize="@dimen/_11sdp"
+        android:textColor="#ffffffff"
+        android:ellipsize="end"
+        android:id="@id/tv_day_ios"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:text="Alarm"
+        android:maxLines="1"
+        android:layout_below="@id/alarm_time_ios"
+        android:fontFamily="@font/font"
+        android:layout_marginStart="@dimen/_20sdp" />
+</RelativeLayout>

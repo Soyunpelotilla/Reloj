@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:orientation="vertical"
+    android:background="#ff1c1c1e"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout
+        android:orientation="vertical"
+        android:background="@drawable/bg_radius_alarm"
+        android:layout_width="fill_parent"
+        android:layout_height="@dimen/_45sdp"
+        android:layout_marginLeft="@dimen/_12sdp"
+        android:layout_marginTop="@dimen/_120sdp"
+        android:layout_marginRight="@dimen/_12sdp"
+        android:layout_marginHorizontal="@dimen/_12sdp">
+        <EditText
+            android:textColor="#ffffffff"
+            android:textColorHint="#ff837e7e"
+            android:id="@id/edt_label"
+            android:background="@null"
+            android:layout_width="fill_parent"
+            android:layout_height="fill_parent"
+            android:hint="@string/labelxx"
+            android:cursorVisible="false"
+            android:maxLines="1"
+            android:maxLength="100"
+            android:inputType="textEmailAddress"
+            android:fontFamily="@font/font"
+            android:layout_marginStart="@dimen/_10sdp"
+            android:layout_marginEnd="@dimen/_10sdp" />
+    </LinearLayout>
+</LinearLayout>

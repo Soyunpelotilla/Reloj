@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:gravity="center"
+    android:orientation="vertical"
+    android:background="@drawable/bg_progresss"
+    android:padding="@dimen/_5sdp"
+    android:layout_width="@dimen/_120sdp"
+    android:layout_height="@dimen/_110sdp"
+    android:layout_marginTop="@dimen/_12sdp"
+    android:layout_marginEnd="@dimen/_12sdp"
+    android:backgroundTint="@color/white"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout
+        android:layout_width="@dimen/_50sdp"
+        android:layout_height="@dimen/_50sdp">
+        <com.makeramen.roundedimageview.RoundedImageView
+            android:id="@id/ivIcon"
+            android:layout_width="fill_parent"
+            android:layout_height="fill_parent"
+            android:scaleType="centerCrop"
+            app:riv_corner_radius="@dimen/_10sdp" />
+        <com.makeramen.roundedimageview.RoundedImageView
+            android:id="@id/ivIconBorder"
+            android:visibility="gone"
+            android:layout_width="fill_parent"
+            android:layout_height="fill_parent"
+            android:scaleType="centerCrop"
+            app:riv_border_color="#fff5f5f5"
+            app:riv_border_width="1.0dip"
+            app:riv_corner_radius="@dimen/_10sdp" />
+    </FrameLayout>
+    <TextView
+        android:textSize="@dimen/_12sdp"
+        android:textStyle="bold"
+        android:textColor="#ff1c1c1e"
+        android:id="@id/tvName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/_8sdp"
+        android:maxLines="1"
+        android:fontFamily="@font/font" />
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/_5sdp">
+        <TextView
+            android:textSize="@dimen/_10sdp"
+            android:textStyle="bold"
+            android:textColor="#ffffb300"
+            android:id="@id/tvRating"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/font" />
+        <TextView
+            android:textSize="@dimen/_10sdp"
+            android:textStyle="bold"
+            android:textColor="#ff8e8e93"
+            android:id="@id/tvDownloads"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/font"
+            android:layout_marginStart="4.0dip" />
+    </LinearLayout>
+</LinearLayout>

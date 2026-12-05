@@ -1,0 +1,18 @@
+[
+  {
+    "id": "pro_up",
+    "type": "inapp"
+  },
+  {
+    "id": "removead",
+    "type": "inapp"
+  },
+  {
+    "id": "id_weekly",
+    "type": "subs"
+  },
+  {
+    "id": "id_weekly_nosale",
+    "type": "inapp"
+  }
+]

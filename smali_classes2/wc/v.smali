@@ -1,0 +1,3 @@
+.class public interface abstract Lwc/v;
+.super Ljava/lang/Object;
+.source "SourceFile"

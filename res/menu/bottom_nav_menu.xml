@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:icon="@drawable/onoff_world"
+        android:id="@id/worldFragment"
+        android:title="@string/world_clocks" />
+    <item
+        android:icon="@drawable/onoff_alarm_ios"
+        android:id="@id/alarm_ios"
+        android:title="@string/alarmss" />
+    <item
+        android:icon="@drawable/onoff_bedtime_ios"
+        android:id="@id/bedtime_ios"
+        android:title="@string/bedtime" />
+    <item
+        android:icon="@drawable/onoff_timer_stopwatch"
+        android:id="@id/stopwatch_ios"
+        android:title="@string/stopwatch" />
+    <item
+        android:icon="@drawable/onoff_timer_ios"
+        android:id="@id/countdown_ios"
+        android:title="@string/timer" />
+</menu>

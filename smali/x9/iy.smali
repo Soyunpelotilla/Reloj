@@ -1,0 +1,83 @@
+.class public final Lx9/iy;
+.super Lx9/nz;
+.source "SourceFile"
+
+
+# direct methods
+.method public constructor <init>(Ljava/lang/Class;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0, p1}, Lx9/nz;-><init>(Ljava/lang/Class;)V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+    .line 5
+    .line 6
+    .line 7
+    .line 8
+    .line 9
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+.end method
+
+
+# virtual methods
+.method public final a(Lx9/av;)Z
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lx9/nz;->a:Ljava/lang/Class;
+
+    .line 2
+    .line 3
+    check-cast p1, Lx9/lu;
+
+    .line 4
+    .line 5
+    iget-object p1, p1, Lx9/lu;->a:Ljava/lang/reflect/Field;
+
+    .line 6
+    .line 7
+    invoke-virtual {p1}, Ljava/lang/reflect/Field;->getType()Ljava/lang/Class;
+
+    .line 8
+    .line 9
+    .line 10
+    move-result-object p1
+
+    .line 11
+    invoke-virtual {v0, p1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+
+    .line 12
+    .line 13
+    .line 14
+    move-result p1
+
+    .line 15
+    return p1
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+.end method

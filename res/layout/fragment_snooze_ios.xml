@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:orientation="vertical"
+    android:background="#ff1c1c1e"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout
+        android:background="@drawable/bg_radius_alarm"
+        android:layout_width="fill_parent"
+        android:layout_height="@dimen/_190sdp"
+        android:layout_marginLeft="@dimen/_12sdp"
+        android:layout_marginTop="@dimen/_90sdp"
+        android:layout_marginRight="@dimen/_12sdp"
+        android:layout_marginHorizontal="@dimen/_12sdp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tv">
+        <com.shawnlin.numberpicker.NumberPicker
+            android:theme="@style/AppTheme.Picker"
+            android:layout_gravity="center"
+            android:id="@id/nbp_snooze"
+            android:layout_width="wrap_content"
+            android:layout_height="fill_parent"
+            android:layout_marginTop="@dimen/_10sdp"
+            android:layout_marginBottom="@dimen/_10sdp"
+            app:np_dividerColor="#0000ffff"
+            app:np_formatter="@string/number_picker_formatter"
+            app:np_max="60"
+            app:np_min="1"
+            app:np_selectedTextColor="#ffffffff"
+            app:np_selectedTextSize="@dimen/_20ssp"
+            app:np_textColor="#ff5c5c5e"
+            app:np_textSize="@dimen/_16ssp"
+            app:np_value="10"
+            app:np_wheelItemCount="7" />
+        <RelativeLayout
+            android:layout_gravity="center_vertical"
+            android:layout_width="fill_parent"
+            android:layout_height="@dimen/_30sdp">
+            <TextView
+                android:textSize="@dimen/_12ssp"
+                android:textColor="#ffffffff"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/mins"
+                android:layout_centerVertical="true"
+                android:fontFamily="@font/font"
+                android:layout_marginEnd="@dimen/_80sdp"
+                android:layout_alignParentEnd="true" />
+            <View
+                android:background="#ff4e4e51"
+                android:layout_width="fill_parent"
+                android:layout_height="0.5dip"
+                android:layout_alignParentTop="true" />
+            <View
+                android:background="#ff4e4e51"
+                android:layout_width="fill_parent"
+                android:layout_height="0.5dip"
+                android:layout_alignParentBottom="true" />
+        </RelativeLayout>
+    </FrameLayout>
+</LinearLayout>

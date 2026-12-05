@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation
+    android:id="@id/mobile_navigation"
+    app:startDestination="@id/alarm_ios"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <fragment
+        android:label="@string/alarm"
+        android:name="com.nhstudio.alarmioss.screen.alarm.AlarmIosFragment"
+        android:id="@id/alarm_ios">
+        <action
+            android:id="@id/action_alarm_ios_to_exit_Fragment"
+            app:destination="@id/exit_Fragment"
+            app:enterAnim="@anim/slide_in_left"
+            app:exitAnim="@anim/slide_out_right" />
+        <action
+            android:id="@id/action_alarm_ios_to_seting"
+            app:destination="@id/seting" />
+        <action
+            android:id="@id/action_alarm_ios_to_removeADfr"
+            app:destination="@id/removeADfr"
+            app:enterAnim="@anim/slide_in_up"
+            app:exitAnim="@anim/slide_out_up" />
+        <action
+            android:id="@id/action_alarm_ios_to_editAlarm"
+            app:destination="@id/editAlarmHostFragment"
+            app:enterAnim="@anim/slide_in_up"
+            app:exitAnim="@anim/slide_out_up"
+            app:popExitAnim="@anim/slide_out_down" />
+        <action
+            android:id="@id/action_alarm_ios_to_tutorialFragment"
+            app:destination="@id/tutorialFragment" />
+    </fragment>
+    <fragment
+        android:label="@string/timer"
+        android:name="com.nhstudio.alarmioss.screen.timer.TimerFragment"
+        android:id="@id/countdown_ios">
+        <action
+            android:id="@id/action_countdown_ios_to_soundFragment"
+            app:destination="@id/soundFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left" />
+    </fragment>
+    <fragment
+        android:label="@string/stopwatch"
+        android:name="com.nhstudio.alarmioss.screen.stopwatch.StopwatchFragment"
+        android:id="@id/stopwatch_ios" />
+    <fragment
+        android:label="fragment_setting"
+        android:name="com.nhstudio.alarmioss.screen.setting.SettingFragment"
+        android:id="@id/seting">
+        <action
+            android:id="@id/action_settitng_to_editAlarm"
+            app:destination="@id/editAlarmHostFragment"
+            app:enterAnim="@anim/slide_in_up"
+            app:exitAnim="@anim/slide_out_up"
+            app:popExitAnim="@anim/slide_out_down" />
+        <action
+            android:id="@id/action_seting_to_pivacyFragment"
+            app:destination="@id/pivacyFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left" />
+        <action
+            android:id="@id/action_seting_to_background_fragment"
+            app:destination="@id/background_fragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left" />
+        <action
+            android:id="@id/action_seting_to_removeADfr"
+            app:destination="@id/removeADfr"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left" />
+        <action
+            android:id="@id/action_seting_to_tutorialFragment"
+            app:destination="@id/tutorialFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left" />
+        <action
+            android:id="@id/action_seting_to_myAdsFragment"
+            app:destination="@id/myAdsFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left" />
+    </fragment>
+    <fragment
+        android:label="PivacyFragment"
+        android:name="com.nhstudio.alarmioss.screen.setting.PivacyFragment"
+        android:id="@id/pivacyFragment" />
+    <fragment
+        android:label="fragment_bed_time"
+        android:name="com.nhstudio.alarmioss.screen.bedtime.BedTimeFragment"
+        android:id="@id/bedtime_ios">
+        <action
+            android:id="@id/action_bedtime_ios_to_seting"
+            app:destination="@id/seting"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left" />
+        <action
+            android:id="@id/action_bedtime_ios_to_editAlarm"
+            app:destination="@id/editAlarmHostFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left" />
+        <action
+            android:id="@id/action_bedtime_ios_to_myAdsFragment"
+            app:destination="@id/myAdsFragment" />
+    </fragment>
+    <fragment
+        android:label="fragment_exit_"
+        android:name="com.nhstudio.alarmioss.screen.alarm.ExitFragment"
+        android:id="@id/exit_Fragment">
+        <action
+            android:id="@id/action_exit_Fragment_to_alarm_ios"
+            app:destination="@id/alarm_ios"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right" />
+        <action
+            android:id="@id/action_exit_Fragment_to_seting"
+            app:destination="@id/seting"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right" />
+    </fragment>
+    <fragment
+        android:label="Background_fragment"
+        android:name="com.nhstudio.alarmioss.screen.setting.Background_fragment"
+        android:id="@id/background_fragment" />
+    <fragment
+        android:label="fragment_world"
+        android:name="com.nhstudio.alarmioss.screen.clockworld.WorldFragment"
+        android:id="@id/worldFragment" />
+    <fragment
+        android:label="fragment_remove_a_dfr"
+        android:name="com.nhstudio.alarmioss.screen.setting.RemoveADfr"
+        android:id="@id/removeADfr">
+        <action
+            android:id="@id/action_removeADfr_to_pivacyFragment"
+            app:destination="@id/pivacyFragment" />
+        <action
+            android:id="@id/action_removeADfr_to_seting"
+            app:destination="@id/seting" />
+    </fragment>
+    <fragment
+        android:label="fragment_tutorial"
+        android:name="com.nhstudio.alarmioss.screen.setting.TutorialFragment"
+        android:id="@id/tutorialFragment" />
+    <fragment
+        android:label="fragment_edit_alarm_host"
+        android:name="com.nhstudio.alarmioss.screen.alarm.EditAlarmHostFragment"
+        android:id="@id/editAlarmHostFragment">
+        <action
+            android:id="@id/action_editAlarmHostFragment_to_alarm_ios"
+            app:destination="@id/alarm_ios"
+            app:exitAnim="@anim/slide_out_down"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right" />
+    </fragment>
+    <fragment
+        android:label="SoundFragment"
+        android:name="com.nhstudio.alarmioss.screen.alarm.SoundFragment"
+        android:id="@id/soundFragment" />
+    <fragment
+        android:label="fragment_my_ads"
+        android:name="com.nhstudio.alarmioss.screen.setting.MyAdsFragment"
+        android:id="@id/myAdsFragment" />
+</navigation>

@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    android:theme="@style/NewDialog"
+    android:background="@color/tranparent"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout
+        android:gravity="center"
+        android:orientation="vertical"
+        android:background="@drawable/bg_native_layout"
+        android:paddingLeft="@dimen/_20sdp"
+        android:paddingRight="@dimen/_20sdp"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/_10sdp"
+        android:layout_marginTop="@dimen/_20sdp"
+        android:layout_marginRight="@dimen/_10sdp">
+        <TextView
+            android:textSize="@dimen/_13ssp"
+            android:textStyle="bold"
+            android:textColor="@color/black"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_10sdp"
+            android:text="RATE US"
+            android:fontFamily="@font/font" />
+        <ImageView
+            android:layout_width="@dimen/_170sdp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_10sdp"
+            android:layout_marginBottom="@dimen/_10sdp"
+            android:adjustViewBounds="true"
+            app:srcCompat="@drawable/rate" />
+        <TextView
+            android:textSize="@dimen/_12sdp"
+            android:textColor="#ff000000"
+            android:gravity="center"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_15sdp"
+            android:layout_marginBottom="@dimen/_15sdp"
+            android:text="@string/pls_rate_app" />
+        <LinearLayout
+            android:orientation="horizontal"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/_20sdp">
+            <ImageView
+                android:id="@id/one_star"
+                android:layout_width="@dimen/_30sdp"
+                android:layout_height="@dimen/_30sdp"
+                android:scaleType="fitXY"
+                app:srcCompat="@drawable/ic_star_off" />
+            <ImageView
+                android:id="@id/two_star"
+                android:layout_width="@dimen/_30sdp"
+                android:layout_height="@dimen/_30sdp"
+                android:scaleType="fitXY"
+                app:srcCompat="@drawable/ic_star_off" />
+            <ImageView
+                android:id="@id/three_star"
+                android:layout_width="@dimen/_30sdp"
+                android:layout_height="@dimen/_30sdp"
+                android:scaleType="fitXY"
+                app:srcCompat="@drawable/ic_star_off" />
+            <ImageView
+                android:id="@id/four_star"
+                android:layout_width="@dimen/_30sdp"
+                android:layout_height="@dimen/_30sdp"
+                android:scaleType="fitXY"
+                app:srcCompat="@drawable/ic_star_off" />
+            <ImageView
+                android:id="@id/five_star"
+                android:layout_width="@dimen/_30sdp"
+                android:layout_height="@dimen/_30sdp"
+                android:scaleType="fitXY"
+                app:srcCompat="@drawable/ic_star_off" />
+        </LinearLayout>
+        <RelativeLayout
+            android:id="@id/layout_send_rate"
+            android:background="@drawable/round_bg_bedtime2"
+            android:padding="@dimen/_8sdp"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/_10sdp">
+            <TextView
+                android:textSize="@dimen/_14sdp"
+                android:textColor="#ffffffff"
+                android:id="@id/txt1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/send_now"
+                android:layout_centerInParent="true"
+                android:layout_marginStart="@dimen/_15sdp" />
+        </RelativeLayout>
+        <RelativeLayout
+            android:id="@id/btn_later"
+            android:background="@drawable/boder2"
+            android:padding="@dimen/_8sdp"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/_15sdp">
+            <TextView
+                android:textSize="@dimen/_14sdp"
+                android:textColor="@color/black"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/later"
+                android:layout_centerInParent="true"
+                android:layout_marginStart="@dimen/_15sdp" />
+        </RelativeLayout>
+    </LinearLayout>
+    <ImageView
+        android:id="@id/btn_close_dialog"
+        android:layout_width="@dimen/_15sdp"
+        android:layout_height="@dimen/_15sdp"
+        android:layout_marginTop="@dimen/_28sdp"
+        android:scaleType="fitXY"
+        android:layout_marginEnd="@dimen/_20sdp"
+        android:layout_alignParentEnd="true"
+        app:srcCompat="@drawable/ic_exit" />
+</RelativeLayout>

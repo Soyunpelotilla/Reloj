@@ -1,0 +1,8 @@
+.class public interface abstract Lcom/google/android/gms/internal/play_billing/y7;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# virtual methods
+.method public abstract a(Ljava/lang/Class;)Lcom/google/android/gms/internal/play_billing/x7;
+.end method

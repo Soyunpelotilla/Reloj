@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    android:background="#ff000000"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:background="#ff000000"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content">
+        <LinearLayout
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:id="@id/check_damua"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content">
+            <TextView
+                android:textSize="@dimen/_25ssp"
+                android:textColor="#ffff9100"
+                android:layout_gravity="center_horizontal"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_10sdp"
+                android:text="Pro Version"
+                android:textAllCaps="true"
+                android:fontFamily="@font/font" />
+            <TextView
+                android:textSize="@dimen/_14ssp"
+                android:textColor="#ffffffff"
+                android:gravity="center"
+                android:layout_gravity="center_horizontal"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_30sdp"
+                android:text="@string/i_m_so_happy_when_you_love_this_application_please_upgrade_to_the_pro_version_for_the_best_experience_as_well_as_help_us_with_have_the_cost_to_operate_thanks_you_so_much"
+                android:fontFamily="@font/font" />
+            <TextView
+                android:textSize="@dimen/_15ssp"
+                android:textColor="#ffff9100"
+                android:layout_gravity="center_horizontal"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_15sdp"
+                android:text="@string/remove_all_ads"
+                android:textAllCaps="true"
+                android:fontFamily="@font/font" />
+            <TextView
+                android:textSize="@dimen/_14ssp"
+                android:textColor="#ffdc8616"
+                android:layout_gravity="center_horizontal"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_10sdp"
+                android:text="@string/speed_up"
+                android:fontFamily="@font/font" />
+            <TextView
+                android:textSize="@dimen/_14ssp"
+                android:textColor="#ffdc8616"
+                android:layout_gravity="center_horizontal"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_10sdp"
+                android:text="@string/add_more_features"
+                android:fontFamily="@font/font" />
+            <TextView
+                android:textSize="@dimen/_15ssp"
+                android:textColor="#ffdc8616"
+                android:layout_gravity="center_horizontal"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_10sdp"
+                android:text="@string/only_1_purchase"
+                android:fontFamily="@font/font" />
+            <TextView
+                android:textSize="@dimen/_15ssp"
+                android:textColor="#ffdc8616"
+                android:layout_gravity="center_horizontal"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_10sdp"
+                android:text="@string/use_forever"
+                android:fontFamily="@font/font" />
+            <TextView
+                android:textSize="@dimen/_35sdp"
+                android:textColor="#ffff9100"
+                android:id="@id/price_piap"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_30sdp"
+                android:text="1,59$" />
+            <TextView
+                android:textSize="@dimen/_25sdp"
+                android:textColor="#ffff9100"
+                android:id="@id/price_piap_fake"
+                android:background="@drawable/line"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_15sdp"
+                android:text="2,59$" />
+        </LinearLayout>
+        <Button
+            android:textSize="@dimen/_13ssp"
+            android:textStyle="bold"
+            android:textColor="#ffffffff"
+            android:layout_gravity="center_horizontal"
+            android:id="@id/btn_buy"
+            android:background="@drawable/button_selector2"
+            android:layout_width="@dimen/_180sdp"
+            android:layout_height="@dimen/_45sdp"
+            android:layout_marginTop="@dimen/_50sdp"
+            android:text="@string/buy_now"
+            android:textAllCaps="true"
+            android:fontFamily="@font/font" />
+        <RelativeLayout
+            android:id="@id/to_policy"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/_30sdp"
+            android:layout_marginTop="@dimen/_10sdp"
+            android:layout_marginRight="@dimen/_30sdp"
+            android:layout_marginHorizontal="@dimen/_30sdp">
+            <TextView
+                android:textColor="#ffffffff"
+                android:id="@id/tv"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/read_more_about_our"
+                android:layout_marginStart="@dimen/_30sdp" />
+            <TextView
+                android:textColor="#ffff9100"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/terms_and_policies"
+                android:layout_marginStart="@dimen/_4sdp"
+                android:layout_toEndOf="@id/tv" />
+        </RelativeLayout>
+        <TextView
+            android:textSize="@dimen/_11ssp"
+            android:textColor="@color/main_color"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/_15sdp"
+            android:layout_marginTop="@dimen/_20sdp"
+            android:layout_marginRight="@dimen/_15sdp"
+            android:text="@string/note_pro"
+            android:layout_marginHorizontal="@dimen/_15sdp" />
+        <RelativeLayout
+            android:id="@id/feed_back_pay"
+            android:background="@drawable/round_bg_timer"
+            android:focusable="true"
+            android:clickable="true"
+            android:layout_width="@dimen/_115sdp"
+            android:layout_height="@dimen/_30sdp"
+            android:layout_marginTop="@dimen/_20sdp"
+            android:layout_marginEnd="@dimen/_5sdp">
+            <TextView
+                android:textColor="#ffffffff"
+                android:gravity="center"
+                android:layout_width="fill_parent"
+                android:layout_height="fill_parent"
+                android:text="@string/feedback_payment"
+                android:layout_centerInParent="true"
+                android:layout_centerVertical="true"
+                android:fontFamily="@font/font"
+                android:layout_marginStart="@dimen/_6sdp" />
+        </RelativeLayout>
+        <View
+            android:layout_width="fill_parent"
+            android:layout_height="@dimen/_65sdp" />
+    </LinearLayout>
+</ScrollView>

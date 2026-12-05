@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    android:id="@id/alarm_frame_ios"
+    android:background="@drawable/alarm_selecter"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View
+        android:background="#ff2c2c2e"
+        android:layout_width="fill_parent"
+        android:layout_height="0.8000001dip"
+        android:layout_marginTop="@dimen/_2sdp"
+        android:layout_below="@id/label_alarm"
+        android:layout_marginStart="@dimen/_14sdp" />
+    <View
+        android:background="#ff2c2c2e"
+        android:layout_width="fill_parent"
+        android:layout_height="0.8000001dip"
+        android:layout_alignParentTop="true"
+        android:layout_marginStart="@dimen/_14sdp" />
+    <TextView
+        android:textSize="@dimen/_25ssp"
+        android:textStyle="bold"
+        android:textColor="#ffff9100"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/_45sdp"
+        android:text="@string/on"
+        android:fontFamily="@font/font"
+        android:layout_marginEnd="@dimen/_15sdp"
+        android:layout_alignParentEnd="true" />
+    <ImageView
+        android:id="@id/more"
+        android:visibility="gone"
+        android:layout_width="@dimen/_6sdp"
+        android:layout_height="@dimen/_12sdp"
+        android:layout_centerVertical="true"
+        android:layout_marginEnd="@dimen/_15sdp"
+        android:layout_alignParentEnd="true" />
+    <TextView
+        android:textSize="@dimen/_36ssp"
+        android:textColor="#ffffffff"
+        android:id="@id/alarm_time_ios2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="15:32"
+        android:fontFamily="@font/font"
+        android:layout_marginStart="@dimen/_15sdp" />
+    <TextView
+        android:textSize="@dimen/_16ssp"
+        android:textColor="#ffffffff"
+        android:id="@id/tv_am"
+        android:visibility="gone"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/_20sdp"
+        android:text="AM"
+        android:fontFamily="@font/font"
+        android:layout_toEndOf="@id/alarm_time_ios2" />
+    <TextView
+        android:textSize="@dimen/_11ssp"
+        android:textColor="#ffffffff"
+        android:ellipsize="end"
+        android:id="@id/tv_day_ios"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="-5.0dip"
+        android:text="Alarm"
+        android:maxLines="1"
+        android:layout_below="@id/alarm_time_ios2"
+        android:fontFamily="@font/font"
+        android:layout_marginStart="@dimen/_20sdp" />
+    <TextView
+        android:textSize="@dimen/_11ssp"
+        android:textColor="#ffffffff"
+        android:ellipsize="end"
+        android:id="@id/sound_alarm"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/_5sdp"
+        android:text="Alarm"
+        android:maxLines="1"
+        android:layout_below="@id/tv_day_ios"
+        android:fontFamily="@font/font"
+        android:layout_marginStart="@dimen/_20sdp" />
+    <LinearLayout
+        android:orientation="horizontal"
+        android:id="@id/ll"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/_5sdp"
+        android:weightSum="2.0"
+        android:layout_below="@id/sound_alarm"
+        android:layout_marginStart="@dimen/_20sdp"
+        android:layout_marginEnd="@dimen/_5sdp">
+        <TextView
+            android:textSize="@dimen/_11ssp"
+            android:textColor="#ffffffff"
+            android:gravity="center_vertical"
+            android:id="@id/mode_impotant"
+            android:layout_width="0.0dip"
+            android:layout_height="wrap_content"
+            android:text="Do math :OFF"
+            android:maxLines="1"
+            android:layout_weight="1.0"
+            android:fontFamily="@font/font" />
+        <TextView
+            android:textSize="@dimen/_11ssp"
+            android:textColor="#ffffffff"
+            android:id="@id/do_math"
+            android:layout_width="0.0dip"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/_4sdp"
+            android:layout_marginRight="@dimen/_4sdp"
+            android:text="Do math :OFF"
+            android:maxLines="1"
+            android:layout_weight="1.0"
+            android:fontFamily="@font/font"
+            android:layout_marginHorizontal="@dimen/_4sdp" />
+    </LinearLayout>
+    <TextView
+        android:textSize="@dimen/_11ssp"
+        android:textColor="#ffffffff"
+        android:id="@id/mode_do_random"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/_20sdp"
+        android:layout_marginTop="@dimen/_2sdp"
+        android:layout_marginRight="@dimen/_20sdp"
+        android:layout_marginBottom="@dimen/_2sdp"
+        android:text="Do math :OFF"
+        android:layout_weight="1.0"
+        android:layout_below="@id/ll"
+        android:fontFamily="@font/font"
+        android:layout_marginHorizontal="@dimen/_20sdp"
+        android:layout_marginVertical="@dimen/_2sdp" />
+    <TextView
+        android:textSize="@dimen/_11ssp"
+        android:textColor="#ffdf8713"
+        android:gravity="end"
+        android:id="@id/tv_remaining"
+        android:layout_width="@dimen/_150sdp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/_5sdp"
+        android:text="Còn 18 giờ 20 phút"
+        android:maxLines="1"
+        android:fontFamily="@font/font"
+        android:layout_marginEnd="@dimen/_5sdp"
+        android:layout_alignParentEnd="true" />
+    <TextView
+        android:textColor="#ffffffff"
+        android:gravity="center"
+        android:id="@id/label_alarm"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/_20sdp"
+        android:layout_marginRight="@dimen/_20sdp"
+        android:text="di hoc đi học"
+        android:maxLines="1"
+        android:layout_below="@id/mode_do_random"
+        android:fontFamily="@font/font"
+        android:layout_marginHorizontal="@dimen/_20sdp" />
+</RelativeLayout>

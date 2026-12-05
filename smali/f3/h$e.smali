@@ -1,0 +1,19 @@
+.class public interface abstract Lf3/h$e;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lf3/h;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x609
+    name = "e"
+.end annotation
+
+
+# virtual methods
+.method public abstract a()Lh3/a;
+.end method

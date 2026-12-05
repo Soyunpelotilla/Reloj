@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:id="@id/rl_bottom"
+        android:background="@drawable/bg_radius_alarm"
+        android:paddingLeft="@dimen/_5sdp"
+        android:paddingRight="@dimen/_5sdp"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:layout_marginTop="@dimen/_20sdp"
+        android:layout_marginBottom="@dimen/_80sdp"
+        android:paddingHorizontal="@dimen/_5sdp">
+        <TextView
+            android:textSize="@dimen/_15sdp"
+            android:textColor="@color/main_color"
+            android:gravity="center"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_50sdp"
+            android:text="@string/load"
+            android:fontFamily="@font/font" />
+        <androidx.core.widget.NestedScrollView
+            android:scrollbarSize="3.0dip"
+            android:scrollbarThumbVertical="@drawable/thumb"
+            android:scrollbars="vertical"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:overScrollMode="never">
+            <LinearLayout
+                android:orientation="vertical"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content">
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@id/rvAudio"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:overScrollMode="never" />
+                <View
+                    android:layout_width="fill_parent"
+                    android:layout_height="@dimen/_60sdp" />
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+        <TextView
+            android:textSize="@dimen/_12sdp"
+            android:textColor="#ffffffff"
+            android:layout_gravity="bottom|center"
+            android:id="@id/tvCancelAudio"
+            android:background="@drawable/round_bg_bedtime"
+            android:paddingLeft="@dimen/_45sdp"
+            android:paddingTop="@dimen/_9sdp"
+            android:paddingRight="@dimen/_45sdp"
+            android:paddingBottom="@dimen/_9sdp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/_10sdp"
+            android:text="@string/cancel"
+            android:fontFamily="@font/font"
+            android:paddingHorizontal="@dimen/_45sdp"
+            android:paddingVertical="@dimen/_9sdp" />
+    </FrameLayout>
+</RelativeLayout>

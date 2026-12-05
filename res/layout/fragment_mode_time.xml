@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:orientation="vertical"
+    android:background="#ff000000"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout
+        android:background="@drawable/round_bg_editalarm"
+        android:layout_width="fill_parent"
+        android:layout_height="@dimen/_42sdp"
+        android:layout_marginTop="@dimen/_20sdp">
+        <ImageView
+            android:id="@id/img_back_mode2"
+            android:padding="@dimen/_1sdp"
+            android:layout_width="@dimen/_22ssp"
+            android:layout_height="@dimen/_22ssp"
+            android:src="@drawable/ic_arrow_back"
+            android:layout_centerVertical="true"
+            android:layout_marginStart="@dimen/_5sdp" />
+        <TextView
+            android:textSize="@dimen/_14ssp"
+            android:textColor="#ffd5942f"
+            android:gravity="center_vertical"
+            android:id="@id/back_mode2"
+            android:layout_width="wrap_content"
+            android:layout_height="fill_parent"
+            android:text="@string/back"
+            android:layout_centerVertical="true"
+            android:fontFamily="@font/font"
+            android:layout_marginStart="-5.0dip"
+            android:layout_toEndOf="@id/img_back_mode2" />
+        <View
+            android:background="#ff1f1f20"
+            android:layout_width="fill_parent"
+            android:layout_height="1.0dip"
+            android:layout_alignParentBottom="true" />
+        <TextView
+            android:textSize="@dimen/_14ssp"
+            android:textColor="#ffffffff"
+            android:gravity="center_vertical"
+            android:layout_width="wrap_content"
+            android:layout_height="fill_parent"
+            android:text="@string/_24_hour_time"
+            android:layout_centerInParent="true"
+            android:fontFamily="@font/font"
+            android:layout_marginStart="@dimen/_10sdp" />
+    </RelativeLayout>
+    <RelativeLayout
+        android:background="#ff191919"
+        android:layout_width="fill_parent"
+        android:layout_height="@dimen/_50sdp"
+        android:layout_marginTop="@dimen/_40sdp">
+        <View
+            android:background="#ff38383a"
+            android:layout_width="fill_parent"
+            android:layout_height="1.0dip"
+            android:layout_alignParentTop="true" />
+        <View
+            android:background="#ff38383a"
+            android:layout_width="fill_parent"
+            android:layout_height="1.0dip"
+            android:layout_alignParentBottom="true" />
+        <TextView
+            android:textSize="@dimen/_12ssp"
+            android:textColor="#ffffffff"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/_24_hour_time"
+            android:layout_centerVertical="true"
+            android:fontFamily="@font/font"
+            android:layout_marginStart="@dimen/_15sdp" />
+        <com.suke.widget.SwitchButton
+            android:id="@id/check_am_pm"
+            android:layout_width="@dimen/_42sdp"
+            android:layout_height="@dimen/_23sdp"
+            android:layout_centerVertical="true"
+            android:layout_marginEnd="@dimen/_15sdp"
+            android:layout_alignParentEnd="true"
+            app:sb_background="#ff2b2b2c"
+            app:sb_show_indicator="false"
+            app:sb_uncheck_color="#ff2b2b2c" />
+    </RelativeLayout>
+</LinearLayout>

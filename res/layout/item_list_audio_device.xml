@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:orientation="horizontal"
+    android:background="#ff2c2c2e"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView
+        android:layout_gravity="center"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/ic_music_blue"
+        android:layout_marginStart="@dimen/_5sdp" />
+    <LinearLayout
+        android:gravity="center_vertical"
+        android:layout_gravity="center_vertical"
+        android:orientation="vertical"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/_8sdp">
+        <View
+            android:id="@id/viewLine"
+            android:background="#ff444446"
+            android:layout_width="fill_parent"
+            android:layout_height="0.5dip" />
+        <TextView
+            android:textSize="@dimen/_12sdp"
+            android:textStyle="normal"
+            android:textColor="@color/hint_white"
+            android:ellipsize="end"
+            android:gravity="start"
+            android:id="@id/tvContentAudio"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_10sdp"
+            android:text="Sound 1"
+            android:maxLines="2"
+            android:fontFamily="@font/font"
+            android:paddingEnd="@dimen/_15sdp" />
+        <TextView
+            android:textSize="@dimen/_8sdp"
+            android:textColor="@color/hint_white"
+            android:ellipsize="end"
+            android:gravity="start"
+            android:id="@id/tvDetailAudio"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:text="wav - 00:20 - 15MB - 10/08/2021"
+            android:maxLines="2"
+            android:fontFamily="@font/font"
+            android:paddingEnd="@dimen/_15sdp" />
+        <View
+            android:background="#ff444446"
+            android:layout_width="fill_parent"
+            android:layout_height="0.5dip"
+            android:layout_marginTop="@dimen/_10sdp" />
+    </LinearLayout>
+</LinearLayout>

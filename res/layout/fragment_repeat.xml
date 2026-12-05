@@ -1,0 +1,239 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:orientation="vertical"
+    android:background="#ff1c1c1e"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <View
+        android:layout_width="fill_parent"
+        android:layout_height="0.6dip"
+        android:layout_marginTop="@dimen/_30sdp" />
+    <LinearLayout
+        android:orientation="vertical"
+        android:background="@drawable/bg_radius_alarm"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/_12sdp"
+        android:layout_marginRight="@dimen/_12sdp"
+        android:layout_marginHorizontal="@dimen/_12sdp">
+        <RelativeLayout
+            android:id="@id/rl_mon"
+            android:background="@drawable/button_selector_top"
+            android:focusable="true"
+            android:clickable="true"
+            android:layout_width="fill_parent"
+            android:layout_height="@dimen/_42sdp">
+            <TextView
+                android:textSize="@dimen/_12ssp"
+                android:textColor="#ffffffff"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/every_monday"
+                android:layout_centerVertical="true"
+                android:fontFamily="@font/font"
+                android:layout_marginStart="@dimen/_15sdp" />
+            <ImageView
+                android:id="@id/check_mon"
+                android:visibility="invisible"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@drawable/ic_check"
+                android:layout_centerVertical="true"
+                android:layout_marginEnd="@dimen/_15sdp"
+                android:layout_alignParentEnd="true" />
+            <View
+                android:background="#ff444446"
+                android:layout_width="fill_parent"
+                android:layout_height="0.5dip"
+                android:layout_alignParentBottom="true"
+                android:layout_marginStart="@dimen/_15sdp" />
+        </RelativeLayout>
+        <RelativeLayout
+            android:id="@id/rl_tue"
+            android:background="@drawable/button_selector4"
+            android:focusable="true"
+            android:clickable="true"
+            android:layout_width="fill_parent"
+            android:layout_height="@dimen/_42sdp">
+            <ImageView
+                android:id="@id/check_tue"
+                android:visibility="invisible"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@drawable/ic_check"
+                android:layout_centerVertical="true"
+                android:layout_marginEnd="@dimen/_15sdp"
+                android:layout_alignParentEnd="true" />
+            <TextView
+                android:textSize="@dimen/_12ssp"
+                android:textColor="#ffffffff"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/every_tuesday"
+                android:layout_centerVertical="true"
+                android:fontFamily="@font/font"
+                android:layout_marginStart="@dimen/_15sdp" />
+            <View
+                android:background="#ff444446"
+                android:layout_width="fill_parent"
+                android:layout_height="0.5dip"
+                android:layout_alignParentBottom="true"
+                android:layout_marginStart="@dimen/_15sdp" />
+        </RelativeLayout>
+        <RelativeLayout
+            android:id="@id/rl_wed"
+            android:background="@drawable/button_selector4"
+            android:focusable="true"
+            android:clickable="true"
+            android:layout_width="fill_parent"
+            android:layout_height="@dimen/_42sdp">
+            <ImageView
+                android:id="@id/check_wed"
+                android:visibility="invisible"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@drawable/ic_check"
+                android:layout_centerVertical="true"
+                android:layout_marginEnd="@dimen/_15sdp"
+                android:layout_alignParentEnd="true" />
+            <TextView
+                android:textSize="@dimen/_12ssp"
+                android:textColor="#ffffffff"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/every_wednesday"
+                android:layout_centerVertical="true"
+                android:fontFamily="@font/font"
+                android:layout_marginStart="@dimen/_15sdp" />
+            <View
+                android:background="#ff444446"
+                android:layout_width="fill_parent"
+                android:layout_height="0.6dip"
+                android:layout_alignParentBottom="true"
+                android:layout_marginStart="@dimen/_15sdp" />
+        </RelativeLayout>
+        <RelativeLayout
+            android:id="@id/rl_thu"
+            android:background="@drawable/button_selector4"
+            android:focusable="true"
+            android:clickable="true"
+            android:layout_width="fill_parent"
+            android:layout_height="@dimen/_42sdp">
+            <ImageView
+                android:id="@id/check_thu"
+                android:visibility="invisible"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@drawable/ic_check"
+                android:layout_centerVertical="true"
+                android:layout_marginEnd="@dimen/_15sdp"
+                android:layout_alignParentEnd="true" />
+            <TextView
+                android:textSize="@dimen/_12ssp"
+                android:textColor="#ffffffff"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/every_thursday"
+                android:layout_centerVertical="true"
+                android:fontFamily="@font/font"
+                android:layout_marginStart="@dimen/_15sdp" />
+            <View
+                android:background="#ff444446"
+                android:layout_width="fill_parent"
+                android:layout_height="0.5dip"
+                android:layout_alignParentBottom="true"
+                android:layout_marginStart="@dimen/_15sdp" />
+        </RelativeLayout>
+        <RelativeLayout
+            android:id="@id/rl_fri"
+            android:background="@drawable/button_selector4"
+            android:focusable="true"
+            android:clickable="true"
+            android:layout_width="fill_parent"
+            android:layout_height="@dimen/_42sdp">
+            <ImageView
+                android:id="@id/check_fri"
+                android:visibility="invisible"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@drawable/ic_check"
+                android:layout_centerVertical="true"
+                android:layout_marginEnd="@dimen/_15sdp"
+                android:layout_alignParentEnd="true" />
+            <TextView
+                android:textSize="@dimen/_12ssp"
+                android:textColor="#ffffffff"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/every_friday"
+                android:layout_centerVertical="true"
+                android:fontFamily="@font/font"
+                android:layout_marginStart="@dimen/_15sdp" />
+            <View
+                android:background="#ff444446"
+                android:layout_width="fill_parent"
+                android:layout_height="0.5dip"
+                android:layout_alignParentBottom="true"
+                android:layout_marginStart="@dimen/_15sdp" />
+        </RelativeLayout>
+        <RelativeLayout
+            android:id="@id/rl_sar"
+            android:background="@drawable/button_selector4"
+            android:focusable="true"
+            android:clickable="true"
+            android:layout_width="fill_parent"
+            android:layout_height="@dimen/_42sdp">
+            <ImageView
+                android:id="@id/check_sat"
+                android:visibility="invisible"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@drawable/ic_check"
+                android:layout_centerVertical="true"
+                android:layout_marginEnd="@dimen/_15sdp"
+                android:layout_alignParentEnd="true" />
+            <TextView
+                android:textSize="@dimen/_12ssp"
+                android:textColor="#ffffffff"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/every_saturday"
+                android:layout_centerVertical="true"
+                android:fontFamily="@font/font"
+                android:layout_marginStart="@dimen/_15sdp" />
+            <View
+                android:background="#ff444446"
+                android:layout_width="fill_parent"
+                android:layout_height="0.5dip"
+                android:layout_alignParentBottom="true"
+                android:layout_marginStart="@dimen/_15sdp" />
+        </RelativeLayout>
+        <RelativeLayout
+            android:id="@id/rl_sun"
+            android:background="@drawable/button_selector_bottom"
+            android:focusable="true"
+            android:clickable="true"
+            android:layout_width="fill_parent"
+            android:layout_height="@dimen/_42sdp">
+            <ImageView
+                android:id="@id/check_sun"
+                android:visibility="invisible"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@drawable/ic_check"
+                android:layout_centerVertical="true"
+                android:layout_marginEnd="@dimen/_15sdp"
+                android:layout_alignParentEnd="true" />
+            <TextView
+                android:textSize="@dimen/_12ssp"
+                android:textColor="#ffffffff"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/every_sunday"
+                android:layout_centerVertical="true"
+                android:fontFamily="@font/font"
+                android:layout_marginStart="@dimen/_15sdp" />
+        </RelativeLayout>
+    </LinearLayout>
+</LinearLayout>

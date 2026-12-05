@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<defaultsMap>
+    <entry>
+        <key>version</key>
+        <value>1</value>
+    </entry>
+    <entry>
+        <key>update</key>
+        <value>false</value>
+    </entry>
+    <entry>
+        <key>link</key>
+        <value>com.nhstudio.icalculator</value>
+    </entry>
+</defaultsMap>

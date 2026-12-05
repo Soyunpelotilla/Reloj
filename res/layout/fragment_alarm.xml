@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    android:orientation="vertical"
+    android:background="#ff000000"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.core.widget.NestedScrollView
+        android:scrollbarSize="3.0dip"
+        android:scrollbarThumbVertical="@drawable/thumb"
+        android:id="@id/myScrollViewAlarm"
+        android:scrollbars="vertical"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="-4.0dip"
+        android:overScrollMode="never">
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content">
+            <RelativeLayout
+                android:layout_width="fill_parent"
+                android:layout_height="@dimen/_30sdp"
+                android:layout_marginTop="@dimen/_45sdp">
+                <TextView
+                    android:textColor="#73ffffff"
+                    android:gravity="end"
+                    android:id="@id/tv_time_next"
+                    android:layout_width="@dimen/_150sdp"
+                    android:layout_height="wrap_content"
+                    android:text=""
+                    android:maxLines="1"
+                    android:layout_alignParentBottom="true"
+                    android:fontFamily="@font/font"
+                    android:layout_marginEnd="@dimen/_5sdp"
+                    android:layout_alignParentEnd="true" />
+                <TextView
+                    android:textSize="@dimen/_20ssp"
+                    android:textStyle="bold"
+                    android:textColor="#ffffffff"
+                    android:id="@id/text"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/alarmss"
+                    android:layout_centerVertical="true"
+                    android:fontFamily="@font/font"
+                    android:layout_marginStart="@dimen/_15sdp" />
+                <TextView
+                    android:textSize="@dimen/_12ssp"
+                    android:textStyle="bold"
+                    android:textColor="#fffa8d00"
+                    android:gravity="center"
+                    android:id="@id/up"
+                    android:background="@drawable/round_bg_timer"
+                    android:padding="@dimen/_3sdp"
+                    android:visibility="gone"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/_1sdp"
+                    android:text="@string/upgrade_pro"
+                    android:layout_centerVertical="true"
+                    android:textAllCaps="true"
+                    android:fontFamily="@font/font"
+                    android:layout_marginStart="@dimen/_20sdp"
+                    android:layout_toEndOf="@id/text" />
+                <ImageView
+                    android:id="@id/setting_alarm"
+                    android:visibility="gone"
+                    android:layout_width="@dimen/_34sdp"
+                    android:layout_height="@dimen/_24sdp"
+                    android:layout_centerVertical="true"
+                    android:layout_marginEnd="@dimen/_15sdp"
+                    android:layout_alignParentEnd="true"
+                    app:srcCompat="@drawable/circle_choose_yes" />
+            </RelativeLayout>
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@id/alarms_list_ios"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_6sdp" />
+            <View
+                android:layout_width="fill_parent"
+                android:layout_height="@dimen/_70sdp" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+    <RelativeLayout
+        android:orientation="horizontal"
+        android:background="#f5000000"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content">
+        <TextView
+            android:textSize="@dimen/_14ssp"
+            android:textColor="#ffd5942f"
+            android:gravity="center_vertical"
+            android:id="@id/edit"
+            android:layout_width="@dimen/_95sdp"
+            android:layout_height="@dimen/_35sdp"
+            android:layout_marginTop="@dimen/_5sdp"
+            android:text="@string/edit"
+            android:fontFamily="@font/font"
+            android:paddingStart="@dimen/_15sdp" />
+        <ImageView
+            android:id="@id/add"
+            android:padding="@dimen/_8sdp"
+            android:paddingBottom="@dimen/_5sdp"
+            android:layout_width="@dimen/_60sdp"
+            android:layout_height="@dimen/_40sdp"
+            android:layout_marginTop="@dimen/_1sdp"
+            android:src="@drawable/plus"
+            android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+</RelativeLayout>

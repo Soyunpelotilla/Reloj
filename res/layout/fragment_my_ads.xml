@@ -1,0 +1,960 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    android:id="@id/root_ads"
+    android:background="#ff000000"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ScrollView
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:fillViewport="true"
+        android:overScrollMode="never">
+        <LinearLayout
+            android:orientation="vertical"
+            android:id="@id/ll_root"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content">
+            <LinearLayout
+                android:orientation="horizontal"
+                android:id="@id/ll_back"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content">
+                <ImageView
+                    android:id="@id/img_back"
+                    android:layout_width="@dimen/_25sdp"
+                    android:layout_height="@dimen/_25sdp"
+                    android:layout_marginTop="@dimen/_12sdp"
+                    android:src="@drawable/ic_arrow_back" />
+                <TextView
+                    android:textSize="@dimen/_24sdp"
+                    android:textStyle="bold"
+                    android:textColor="@color/main_color"
+                    android:id="@id/setting"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/_8sdp"
+                    android:text="iOS App"
+                    android:fontFamily="@font/font" />
+            </LinearLayout>
+            <RelativeLayout
+                android:id="@id/ads_maytinh"
+                android:background="@drawable/button_selector"
+                android:focusable="true"
+                android:clickable="true"
+                android:layout_width="fill_parent"
+                android:layout_height="@dimen/_60sdp"
+                android:layout_marginTop="@dimen/_5sdp">
+                <ImageView
+                    android:id="@id/img_nextA"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:src="@drawable/ic_next"
+                    android:layout_centerVertical="true"
+                    android:layout_marginEnd="@dimen/_15sdp"
+                    android:layout_alignParentEnd="true" />
+                <TextView
+                    android:textSize="@dimen/_12sdp"
+                    android:textColor="@color/main_color"
+                    android:gravity="center"
+                    android:layout_width="wrap_content"
+                    android:layout_height="@dimen/_15sdp"
+                    android:layout_marginTop="@dimen/_2sdp"
+                    android:text="Ad Sponsored"
+                    android:fontFamily="@font/font"
+                    android:layout_marginStart="@dimen/_15sdp"
+                    android:layout_alignParentEnd="true" />
+                <com.makeramen.roundedimageview.RoundedImageView
+                    android:id="@id/card1"
+                    android:layout_width="@dimen/_40sdp"
+                    android:layout_height="@dimen/_40sdp"
+                    android:scaleType="fitXY"
+                    android:layout_centerVertical="true"
+                    android:layout_marginStart="@dimen/_15sdp"
+                    app:riv_corner_radius="@dimen/_8sdp" />
+                <TextView
+                    android:textSize="@dimen/_14sdp"
+                    android:textStyle="bold"
+                    android:textColor="#ffffffff"
+                    android:id="@id/tv_ads1A"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Calculator iOS"
+                    android:maxLines="1"
+                    android:layout_centerVertical="true"
+                    android:fontFamily="@font/font"
+                    android:layout_marginStart="@dimen/_10sdp"
+                    android:layout_toStartOf="@id/img_nextA"
+                    android:layout_toEndOf="@id/card1" />
+                <View
+                    android:background="#ff2c2c2e"
+                    android:layout_width="fill_parent"
+                    android:layout_height="0.5dip"
+                    android:layout_alignParentTop="true" />
+                <View
+                    android:background="#ff2c2c2e"
+                    android:layout_width="fill_parent"
+                    android:layout_height="0.5dip"
+                    android:layout_alignParentBottom="true"
+                    android:layout_marginStart="@dimen/_15sdp" />
+            </RelativeLayout>
+            <RelativeLayout
+                android:id="@id/ads_ghichu"
+                android:background="@drawable/button_selector"
+                android:focusable="true"
+                android:clickable="true"
+                android:layout_width="fill_parent"
+                android:layout_height="@dimen/_60sdp">
+                <ImageView
+                    android:id="@id/img_next2A"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:src="@drawable/ic_next"
+                    android:layout_centerVertical="true"
+                    android:layout_marginEnd="19.0dip"
+                    android:layout_alignParentEnd="true" />
+                <TextView
+                    android:textSize="@dimen/_12sdp"
+                    android:textColor="@color/main_color"
+                    android:gravity="center"
+                    android:layout_width="wrap_content"
+                    android:layout_height="@dimen/_15sdp"
+                    android:layout_marginTop="@dimen/_2sdp"
+                    android:text="Ad Sponsored"
+                    android:fontFamily="@font/font"
+                    android:layout_marginStart="@dimen/_15sdp"
+                    android:layout_alignParentEnd="true" />
+                <com.makeramen.roundedimageview.RoundedImageView
+                    android:id="@id/card2"
+                    android:layout_width="@dimen/_40sdp"
+                    android:layout_height="@dimen/_40sdp"
+                    android:scaleType="fitXY"
+                    android:layout_centerVertical="true"
+                    android:layout_marginStart="@dimen/_15sdp"
+                    app:riv_corner_radius="@dimen/_8sdp" />
+                <TextView
+                    android:textSize="@dimen/_14sdp"
+                    android:textStyle="bold"
+                    android:textColor="#ffffffff"
+                    android:id="@id/tv_ads2"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Download Notes iOS"
+                    android:maxLines="1"
+                    android:layout_centerVertical="true"
+                    android:fontFamily="@font/font"
+                    android:layout_marginStart="@dimen/_10sdp"
+                    android:layout_toStartOf="@id/img_next2A"
+                    android:layout_toEndOf="@id/card2" />
+                <View
+                    android:id="@id/view11A"
+                    android:background="#ff2c2c2e"
+                    android:layout_width="fill_parent"
+                    android:layout_height="0.5dip"
+                    android:layout_alignParentBottom="true"
+                    android:layout_marginStart="@dimen/_15sdp" />
+            </RelativeLayout>
+            <RelativeLayout
+                android:id="@id/adsCall"
+                android:background="@drawable/button_selector"
+                android:focusable="true"
+                android:clickable="true"
+                android:layout_width="fill_parent"
+                android:layout_height="@dimen/_60sdp">
+                <ImageView
+                    android:id="@id/imgCall"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:src="@drawable/ic_next"
+                    android:layout_centerVertical="true"
+                    android:layout_marginEnd="19.0dip"
+                    android:layout_alignParentEnd="true" />
+                <TextView
+                    android:textSize="@dimen/_12sdp"
+                    android:textColor="@color/main_color"
+                    android:gravity="center"
+                    android:layout_width="wrap_content"
+                    android:layout_height="@dimen/_15sdp"
+                    android:layout_marginTop="@dimen/_2sdp"
+                    android:text="Ad Sponsored"
+                    android:fontFamily="@font/font"
+                    android:layout_marginStart="@dimen/_15sdp"
+                    android:layout_alignParentEnd="true" />
+                <com.makeramen.roundedimageview.RoundedImageView
+                    android:id="@id/cardCall"
+                    android:layout_width="@dimen/_40sdp"
+                    android:layout_height="@dimen/_40sdp"
+                    android:scaleType="fitXY"
+                    android:layout_centerVertical="true"
+                    android:layout_marginStart="@dimen/_15sdp"
+                    app:riv_corner_radius="@dimen/_8sdp" />
+                <TextView
+                    android:textSize="@dimen/_14sdp"
+                    android:textStyle="bold"
+                    android:textColor="#ffffffff"
+                    android:id="@id/tvCall"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Call iOS App"
+                    android:maxLines="1"
+                    android:layout_centerVertical="true"
+                    android:fontFamily="@font/font"
+                    android:layout_marginStart="@dimen/_10sdp"
+                    android:layout_toStartOf="@id/imgCall"
+                    android:layout_toEndOf="@id/cardCall" />
+                <View
+                    android:id="@id/viewCall"
+                    android:background="#ff2c2c2e"
+                    android:layout_width="fill_parent"
+                    android:layout_height="0.5dip"
+                    android:layout_alignParentBottom="true"
+                    android:layout_marginStart="@dimen/_15sdp" />
+            </RelativeLayout>
+            <RelativeLayout
+                android:id="@id/adsKey"
+                android:background="@drawable/button_selector"
+                android:focusable="true"
+                android:clickable="true"
+                android:layout_width="fill_parent"
+                android:layout_height="@dimen/_60sdp">
+                <ImageView
+                    android:id="@id/imgKey"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:src="@drawable/ic_next"
+                    android:layout_centerVertical="true"
+                    android:layout_marginEnd="19.0dip"
+                    android:layout_alignParentEnd="true" />
+                <TextView
+                    android:textSize="@dimen/_12sdp"
+                    android:textColor="@color/main_color"
+                    android:gravity="center"
+                    android:layout_width="wrap_content"
+                    android:layout_height="@dimen/_15sdp"
+                    android:layout_marginTop="@dimen/_2sdp"
+                    android:text="Ad Sponsored"
+                    android:fontFamily="@font/font"
+                    android:layout_marginStart="@dimen/_15sdp"
+                    android:layout_alignParentEnd="true" />
+                <com.makeramen.roundedimageview.RoundedImageView
+                    android:id="@id/cardKey"
+                    android:layout_width="@dimen/_40sdp"
+                    android:layout_height="@dimen/_40sdp"
+                    android:scaleType="fitXY"
+                    android:layout_centerVertical="true"
+                    android:layout_marginStart="@dimen/_15sdp"
+                    app:riv_corner_radius="@dimen/_8sdp" />
+                <TextView
+                    android:textSize="@dimen/_14sdp"
+                    android:textStyle="bold"
+                    android:textColor="#ffffffff"
+                    android:id="@id/tvKey"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Keyboard iOS App"
+                    android:maxLines="1"
+                    android:layout_centerVertical="true"
+                    android:fontFamily="@font/font"
+                    android:layout_marginStart="@dimen/_10sdp"
+                    android:layout_toStartOf="@id/imgKey"
+                    android:layout_toEndOf="@id/cardKey" />
+                <View
+                    android:id="@id/viewKey"
+                    android:background="#ff2c2c2e"
+                    android:layout_width="fill_parent"
+                    android:layout_height="0.5dip"
+                    android:layout_alignParentBottom="true"
+                    android:layout_marginStart="@dimen/_15sdp" />
+            </RelativeLayout>
+            <RelativeLayout
+                android:id="@id/adsCam"
+                android:background="@drawable/button_selector"
+                android:focusable="true"
+                android:clickable="true"
+                android:layout_width="fill_parent"
+                android:layout_height="@dimen/_60sdp">
+                <ImageView
+                    android:id="@id/imgCam"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:src="@drawable/ic_next"
+                    android:layout_centerVertical="true"
+                    android:layout_marginEnd="19.0dip"
+                    android:layout_alignParentEnd="true" />
+                <TextView
+                    android:textSize="@dimen/_12sdp"
+                    android:textColor="@color/main_color"
+                    android:gravity="center"
+                    android:layout_width="wrap_content"
+                    android:layout_height="@dimen/_15sdp"
+                    android:layout_marginTop="@dimen/_2sdp"
+                    android:text="Ad Sponsored"
+                    android:fontFamily="@font/font"
+                    android:layout_marginStart="@dimen/_15sdp"
+                    android:layout_alignParentEnd="true" />
+                <com.makeramen.roundedimageview.RoundedImageView
+                    android:id="@id/cardCam"
+                    android:layout_width="@dimen/_40sdp"
+                    android:layout_height="@dimen/_40sdp"
+                    android:scaleType="fitXY"
+                    android:layout_centerVertical="true"
+                    android:layout_marginStart="@dimen/_15sdp"
+                    app:riv_corner_radius="@dimen/_8sdp" />
+                <TextView
+                    android:textSize="@dimen/_14sdp"
+                    android:textStyle="bold"
+                    android:textColor="#ffffffff"
+                    android:id="@id/tvCam"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Camera iOS App"
+                    android:maxLines="1"
+                    android:layout_centerVertical="true"
+                    android:fontFamily="@font/font"
+                    android:layout_marginStart="@dimen/_10sdp"
+                    android:layout_toStartOf="@id/imgCam"
+                    android:layout_toEndOf="@id/cardCam" />
+                <View
+                    android:background="#ff2c2c2e"
+                    android:layout_width="fill_parent"
+                    android:layout_height="0.5dip"
+                    android:layout_alignParentBottom="true"
+                    android:layout_marginStart="@dimen/_15sdp" />
+            </RelativeLayout>
+            <RelativeLayout
+                android:id="@id/adsMess"
+                android:background="@drawable/button_selector"
+                android:focusable="true"
+                android:clickable="true"
+                android:layout_width="fill_parent"
+                android:layout_height="@dimen/_60sdp">
+                <ImageView
+                    android:id="@id/imgMess"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:src="@drawable/ic_next"
+                    android:layout_centerVertical="true"
+                    android:layout_marginEnd="19.0dip"
+                    android:layout_alignParentEnd="true" />
+                <TextView
+                    android:textSize="@dimen/_12sdp"
+                    android:textColor="@color/main_color"
+                    android:gravity="center"
+                    android:layout_width="wrap_content"
+                    android:layout_height="@dimen/_15sdp"
+                    android:layout_marginTop="@dimen/_2sdp"
+                    android:text="Ad Sponsored"
+                    android:fontFamily="@font/font"
+                    android:layout_marginStart="@dimen/_15sdp"
+                    android:layout_alignParentEnd="true" />
+                <com.makeramen.roundedimageview.RoundedImageView
+                    android:id="@id/cardMess"
+                    android:layout_width="@dimen/_40sdp"
+                    android:layout_height="@dimen/_40sdp"
+                    android:scaleType="fitXY"
+                    android:layout_centerVertical="true"
+                    android:layout_marginStart="@dimen/_15sdp"
+                    app:riv_corner_radius="@dimen/_8sdp" />
+                <TextView
+                    android:textSize="@dimen/_14sdp"
+                    android:textStyle="bold"
+                    android:textColor="#ffffffff"
+                    android:id="@id/tvMess"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Download Messages iOS"
+                    android:maxLines="1"
+                    android:layout_centerVertical="true"
+                    android:fontFamily="@font/font"
+                    android:layout_marginStart="@dimen/_10sdp"
+                    android:layout_toStartOf="@id/imgMess"
+                    android:layout_toEndOf="@id/cardMess" />
+                <View
+                    android:background="#ff2c2c2e"
+                    android:layout_width="fill_parent"
+                    android:layout_height="0.5dip"
+                    android:layout_alignParentBottom="true"
+                    android:layout_marginStart="@dimen/_15sdp" />
+            </RelativeLayout>
+            <RelativeLayout
+                android:id="@id/adsContact"
+                android:background="@drawable/button_selector"
+                android:focusable="true"
+                android:clickable="true"
+                android:layout_width="fill_parent"
+                android:layout_height="@dimen/_60sdp">
+                <ImageView
+                    android:id="@id/imgContact"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:src="@drawable/ic_next"
+                    android:layout_centerVertical="true"
+                    android:layout_marginEnd="19.0dip"
+                    android:layout_alignParentEnd="true" />
+                <TextView
+                    android:textSize="@dimen/_12sdp"
+                    android:textColor="@color/main_color"
+                    android:gravity="center"
+                    android:layout_width="wrap_content"
+                    android:layout_height="@dimen/_15sdp"
+                    android:layout_marginTop="@dimen/_2sdp"
+                    android:text="Ad Sponsored"
+                    android:fontFamily="@font/font"
+                    android:layout_marginStart="@dimen/_15sdp"
+                    android:layout_alignParentEnd="true" />
+                <com.makeramen.roundedimageview.RoundedImageView
+                    android:id="@id/cardContact"
+                    android:layout_width="@dimen/_40sdp"
+                    android:layout_height="@dimen/_40sdp"
+                    android:scaleType="fitXY"
+                    android:layout_centerVertical="true"
+                    android:layout_marginStart="@dimen/_15sdp"
+                    app:riv_corner_radius="@dimen/_8sdp" />
+                <TextView
+                    android:textSize="@dimen/_14sdp"
+                    android:textStyle="bold"
+                    android:textColor="#ffffffff"
+                    android:id="@id/tvContact"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Contacts iOS App"
+                    android:maxLines="1"
+                    android:layout_centerVertical="true"
+                    android:fontFamily="@font/font"
+                    android:layout_marginStart="@dimen/_10sdp"
+                    android:layout_toStartOf="@id/imgContact"
+                    android:layout_toEndOf="@id/cardContact" />
+                <View
+                    android:id="@id/viewContact"
+                    android:background="#ff2c2c2e"
+                    android:layout_width="fill_parent"
+                    android:layout_height="0.5dip"
+                    android:layout_alignParentBottom="true"
+                    android:layout_marginStart="@dimen/_15sdp" />
+            </RelativeLayout>
+            <RelativeLayout
+                android:id="@id/ads_lich"
+                android:background="@drawable/button_selector"
+                android:focusable="true"
+                android:clickable="true"
+                android:layout_width="fill_parent"
+                android:layout_height="@dimen/_60sdp">
+                <ImageView
+                    android:id="@id/img_lich"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:src="@drawable/ic_next"
+                    android:layout_centerVertical="true"
+                    android:layout_marginEnd="19.0dip"
+                    android:layout_alignParentEnd="true" />
+                <TextView
+                    android:textSize="@dimen/_12sdp"
+                    android:textColor="@color/main_color"
+                    android:gravity="center"
+                    android:layout_width="wrap_content"
+                    android:layout_height="@dimen/_15sdp"
+                    android:layout_marginTop="@dimen/_2sdp"
+                    android:text="Ad Sponsored"
+                    android:fontFamily="@font/font"
+                    android:layout_marginStart="@dimen/_15sdp"
+                    android:layout_alignParentEnd="true" />
+                <com.makeramen.roundedimageview.RoundedImageView
+                    android:id="@id/cardlich"
+                    android:layout_width="@dimen/_40sdp"
+                    android:layout_height="@dimen/_40sdp"
+                    android:scaleType="fitXY"
+                    android:layout_centerVertical="true"
+                    android:layout_marginStart="@dimen/_15sdp"
+                    app:riv_corner_radius="@dimen/_8sdp" />
+                <TextView
+                    android:textSize="@dimen/_14sdp"
+                    android:textStyle="bold"
+                    android:textColor="#ffffffff"
+                    android:id="@id/tv_adslich"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Download Calendar iOS"
+                    android:maxLines="1"
+                    android:layout_centerVertical="true"
+                    android:fontFamily="@font/font"
+                    android:layout_marginStart="@dimen/_10sdp"
+                    android:layout_toStartOf="@id/img_lich"
+                    android:layout_toEndOf="@id/cardlich" />
+                <View
+                    android:id="@id/view11Alich"
+                    android:background="#ff2c2c2e"
+                    android:layout_width="fill_parent"
+                    android:layout_height="0.5dip"
+                    android:layout_alignParentBottom="true"
+                    android:layout_marginStart="@dimen/_15sdp" />
+            </RelativeLayout>
+            <RelativeLayout
+                android:id="@id/adsPhoto"
+                android:background="@drawable/button_selector"
+                android:focusable="true"
+                android:clickable="true"
+                android:layout_width="fill_parent"
+                android:layout_height="@dimen/_60sdp">
+                <ImageView
+                    android:id="@id/imgPhoto"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:src="@drawable/ic_next"
+                    android:layout_centerVertical="true"
+                    android:layout_marginEnd="19.0dip"
+                    android:layout_alignParentEnd="true" />
+                <TextView
+                    android:textSize="@dimen/_12sdp"
+                    android:textColor="@color/main_color"
+                    android:gravity="center"
+                    android:layout_width="wrap_content"
+                    android:layout_height="@dimen/_15sdp"
+                    android:layout_marginTop="@dimen/_2sdp"
+                    android:text="Ad Sponsored"
+                    android:fontFamily="@font/font"
+                    android:layout_marginStart="@dimen/_15sdp"
+                    android:layout_alignParentEnd="true" />
+                <com.makeramen.roundedimageview.RoundedImageView
+                    android:id="@id/cardPhoto"
+                    android:layout_width="@dimen/_40sdp"
+                    android:layout_height="@dimen/_40sdp"
+                    android:scaleType="fitXY"
+                    android:layout_centerVertical="true"
+                    android:layout_marginStart="@dimen/_15sdp"
+                    app:riv_corner_radius="@dimen/_8sdp" />
+                <TextView
+                    android:textSize="@dimen/_14sdp"
+                    android:textStyle="bold"
+                    android:textColor="#ffffffff"
+                    android:id="@id/tvPhoto"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Download Photo iOS"
+                    android:maxLines="1"
+                    android:layout_centerVertical="true"
+                    android:fontFamily="@font/font"
+                    android:layout_marginStart="@dimen/_10sdp"
+                    android:layout_toStartOf="@id/imgPhoto"
+                    android:layout_toEndOf="@id/cardPhoto" />
+                <View
+                    android:id="@id/viewPhoto"
+                    android:background="#ff2c2c2e"
+                    android:layout_width="fill_parent"
+                    android:layout_height="0.5dip"
+                    android:layout_alignParentBottom="true"
+                    android:layout_marginStart="@dimen/_15sdp" />
+            </RelativeLayout>
+            <RelativeLayout
+                android:id="@id/adsReminder"
+                android:background="@drawable/button_selector"
+                android:focusable="true"
+                android:clickable="true"
+                android:layout_width="fill_parent"
+                android:layout_height="@dimen/_60sdp">
+                <ImageView
+                    android:id="@id/imgReminder"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:src="@drawable/ic_next"
+                    android:layout_centerVertical="true"
+                    android:layout_marginEnd="19.0dip"
+                    android:layout_alignParentEnd="true" />
+                <TextView
+                    android:textSize="@dimen/_12sdp"
+                    android:textColor="@color/main_color"
+                    android:gravity="center"
+                    android:layout_width="wrap_content"
+                    android:layout_height="@dimen/_15sdp"
+                    android:layout_marginTop="@dimen/_2sdp"
+                    android:text="Ad Sponsored"
+                    android:fontFamily="@font/font"
+                    android:layout_marginStart="@dimen/_15sdp"
+                    android:layout_alignParentEnd="true" />
+                <com.makeramen.roundedimageview.RoundedImageView
+                    android:id="@id/cardReminder"
+                    android:layout_width="@dimen/_40sdp"
+                    android:layout_height="@dimen/_40sdp"
+                    android:scaleType="fitXY"
+                    android:layout_centerVertical="true"
+                    android:layout_marginStart="@dimen/_15sdp"
+                    app:riv_corner_radius="@dimen/_8sdp" />
+                <TextView
+                    android:textSize="@dimen/_14sdp"
+                    android:textStyle="bold"
+                    android:textColor="#ffffffff"
+                    android:id="@id/tvReminder"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Download Reminder iOS"
+                    android:maxLines="1"
+                    android:layout_centerVertical="true"
+                    android:fontFamily="@font/font"
+                    android:layout_marginStart="@dimen/_10sdp"
+                    android:layout_toStartOf="@id/imgReminder"
+                    android:layout_toEndOf="@id/cardReminder" />
+                <View
+                    android:id="@id/viewReminder"
+                    android:background="#ff2c2c2e"
+                    android:layout_width="fill_parent"
+                    android:layout_height="0.5dip"
+                    android:layout_alignParentBottom="true"
+                    android:layout_marginStart="@dimen/_15sdp" />
+            </RelativeLayout>
+            <RelativeLayout
+                android:id="@id/ads_ghiam"
+                android:background="@drawable/button_selector"
+                android:focusable="true"
+                android:clickable="true"
+                android:layout_width="fill_parent"
+                android:layout_height="@dimen/_60sdp">
+                <ImageView
+                    android:id="@id/img_next3A"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:src="@drawable/ic_next"
+                    android:layout_centerVertical="true"
+                    android:layout_marginEnd="@dimen/_15sdp"
+                    android:layout_alignParentEnd="true" />
+                <TextView
+                    android:textSize="@dimen/_12sdp"
+                    android:textColor="@color/main_color"
+                    android:gravity="center"
+                    android:layout_width="wrap_content"
+                    android:layout_height="@dimen/_15sdp"
+                    android:layout_marginTop="@dimen/_2sdp"
+                    android:text="Ad Sponsored"
+                    android:fontFamily="@font/font"
+                    android:layout_marginStart="@dimen/_15sdp"
+                    android:layout_alignParentEnd="true" />
+                <com.makeramen.roundedimageview.RoundedImageView
+                    android:id="@id/card3"
+                    android:layout_width="@dimen/_40sdp"
+                    android:layout_height="@dimen/_40sdp"
+                    android:scaleType="fitXY"
+                    android:layout_centerVertical="true"
+                    android:layout_marginStart="@dimen/_15sdp"
+                    app:riv_border_color="#ff2c2c2c"
+                    app:riv_border_width="0.5dip"
+                    app:riv_corner_radius="@dimen/_8sdp" />
+                <TextView
+                    android:textSize="@dimen/_14sdp"
+                    android:textStyle="bold"
+                    android:textColor="#ffffffff"
+                    android:id="@id/tv_ads3"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Voice Memos iOS"
+                    android:maxLines="1"
+                    android:layout_centerVertical="true"
+                    android:fontFamily="@font/font"
+                    android:layout_marginStart="@dimen/_10sdp"
+                    android:layout_toStartOf="@id/img_next3A"
+                    android:layout_toEndOf="@id/card3" />
+                <View
+                    android:id="@id/view13A"
+                    android:background="#ff2c2c2e"
+                    android:layout_width="fill_parent"
+                    android:layout_height="0.5dip"
+                    android:layout_alignParentBottom="true"
+                    android:layout_marginStart="@dimen/_15sdp" />
+            </RelativeLayout>
+            <RelativeLayout
+                android:id="@id/ads_laban"
+                android:background="@drawable/button_selector"
+                android:focusable="true"
+                android:clickable="true"
+                android:layout_width="fill_parent"
+                android:layout_height="@dimen/_60sdp">
+                <ImageView
+                    android:id="@id/img_laban"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:src="@drawable/ic_next"
+                    android:layout_centerVertical="true"
+                    android:layout_marginEnd="@dimen/_15sdp"
+                    android:layout_alignParentEnd="true" />
+                <TextView
+                    android:textSize="@dimen/_12sdp"
+                    android:textColor="@color/main_color"
+                    android:gravity="center"
+                    android:layout_width="wrap_content"
+                    android:layout_height="@dimen/_15sdp"
+                    android:layout_marginTop="@dimen/_2sdp"
+                    android:text="Ad Sponsored"
+                    android:fontFamily="@font/font"
+                    android:layout_marginStart="@dimen/_15sdp"
+                    android:layout_alignParentEnd="true" />
+                <com.makeramen.roundedimageview.RoundedImageView
+                    android:id="@id/card6"
+                    android:layout_width="@dimen/_40sdp"
+                    android:layout_height="@dimen/_40sdp"
+                    android:scaleType="fitXY"
+                    android:layout_centerVertical="true"
+                    android:layout_marginStart="@dimen/_15sdp"
+                    app:riv_border_color="#ff2c2c2c"
+                    app:riv_border_width="0.5dip"
+                    app:riv_corner_radius="@dimen/_8sdp" />
+                <TextView
+                    android:textSize="@dimen/_14sdp"
+                    android:textStyle="bold"
+                    android:textColor="#ffffffff"
+                    android:id="@id/tv_laban"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Compass iOS App"
+                    android:maxLines="1"
+                    android:layout_centerVertical="true"
+                    android:fontFamily="@font/font"
+                    android:layout_marginStart="@dimen/_10sdp"
+                    android:layout_toStartOf="@id/img_laban"
+                    android:layout_toEndOf="@id/card6" />
+                <View
+                    android:id="@id/viewLaban"
+                    android:background="#ff2c2c2e"
+                    android:layout_width="fill_parent"
+                    android:layout_height="0.5dip"
+                    android:layout_alignParentBottom="true"
+                    android:layout_marginStart="@dimen/_15sdp" />
+            </RelativeLayout>
+            <RelativeLayout
+                android:id="@id/adsPen"
+                android:background="@drawable/button_selector"
+                android:focusable="true"
+                android:clickable="true"
+                android:layout_width="fill_parent"
+                android:layout_height="@dimen/_60sdp">
+                <ImageView
+                    android:id="@id/imgPen"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:src="@drawable/ic_next"
+                    android:layout_centerVertical="true"
+                    android:layout_marginEnd="@dimen/_15sdp"
+                    android:layout_alignParentEnd="true" />
+                <TextView
+                    android:textSize="@dimen/_12sdp"
+                    android:textColor="@color/main_color"
+                    android:gravity="center"
+                    android:layout_width="wrap_content"
+                    android:layout_height="@dimen/_15sdp"
+                    android:layout_marginTop="@dimen/_2sdp"
+                    android:text="Ad Sponsored"
+                    android:fontFamily="@font/font"
+                    android:layout_marginStart="@dimen/_15sdp"
+                    android:layout_alignParentEnd="true" />
+                <com.makeramen.roundedimageview.RoundedImageView
+                    android:id="@id/cardPen"
+                    android:layout_width="@dimen/_40sdp"
+                    android:layout_height="@dimen/_40sdp"
+                    android:scaleType="fitXY"
+                    android:layout_centerVertical="true"
+                    android:layout_marginStart="@dimen/_15sdp"
+                    app:riv_border_color="#ff2c2c2c"
+                    app:riv_border_width="0.5dip"
+                    app:riv_corner_radius="@dimen/_8sdp" />
+                <TextView
+                    android:textSize="@dimen/_14sdp"
+                    android:textStyle="bold"
+                    android:textColor="#ffffffff"
+                    android:id="@id/tvPen"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Draw iOS App"
+                    android:maxLines="1"
+                    android:layout_centerVertical="true"
+                    android:fontFamily="@font/font"
+                    android:layout_marginStart="@dimen/_10sdp"
+                    android:layout_toStartOf="@id/imgPen"
+                    android:layout_toEndOf="@id/cardPen" />
+                <View
+                    android:id="@id/viewPen"
+                    android:background="#ff2c2c2e"
+                    android:layout_width="fill_parent"
+                    android:layout_height="0.5dip"
+                    android:layout_alignParentBottom="true"
+                    android:layout_marginStart="@dimen/_15sdp" />
+            </RelativeLayout>
+            <RelativeLayout
+                android:id="@id/ads_music"
+                android:background="@drawable/button_selector"
+                android:focusable="true"
+                android:clickable="true"
+                android:layout_width="fill_parent"
+                android:layout_height="@dimen/_60sdp">
+                <ImageView
+                    android:id="@id/img_next4A"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:src="@drawable/ic_next"
+                    android:layout_centerVertical="true"
+                    android:layout_marginEnd="@dimen/_15sdp"
+                    android:layout_alignParentEnd="true" />
+                <TextView
+                    android:textSize="@dimen/_12sdp"
+                    android:textColor="@color/main_color"
+                    android:gravity="center"
+                    android:layout_width="wrap_content"
+                    android:layout_height="@dimen/_15sdp"
+                    android:layout_marginTop="@dimen/_2sdp"
+                    android:text="Ad Sponsored"
+                    android:fontFamily="@font/font"
+                    android:layout_marginStart="@dimen/_15sdp"
+                    android:layout_alignParentEnd="true" />
+                <com.makeramen.roundedimageview.RoundedImageView
+                    android:id="@id/card4"
+                    android:layout_width="@dimen/_40sdp"
+                    android:layout_height="@dimen/_40sdp"
+                    android:scaleType="fitXY"
+                    android:layout_centerVertical="true"
+                    android:layout_marginStart="@dimen/_15sdp"
+                    app:riv_border_color="@color/tranparent"
+                    app:riv_border_width="0.5dip"
+                    app:riv_corner_radius="@dimen/_8sdp" />
+                <TextView
+                    android:textSize="@dimen/_14sdp"
+                    android:textStyle="bold"
+                    android:textColor="#ffffffff"
+                    android:id="@id/tv_ads4"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Music iOS App"
+                    android:maxLines="1"
+                    android:layout_centerVertical="true"
+                    android:fontFamily="@font/font"
+                    android:layout_marginStart="@dimen/_10sdp"
+                    android:layout_toStartOf="@id/img_next4A"
+                    android:layout_toEndOf="@id/card4" />
+                <View
+                    android:id="@id/view14A"
+                    android:background="#ff2c2c2e"
+                    android:layout_width="fill_parent"
+                    android:layout_height="0.5dip"
+                    android:layout_alignParentBottom="true" />
+            </RelativeLayout>
+            <TextView
+                android:textSize="@dimen/_12sdp"
+                android:textStyle="bold"
+                android:textColor="@color/main_color"
+                android:id="@id/tvThanksIos"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/_15sdp"
+                android:layout_marginTop="@dimen/_20sdp"
+                android:layout_marginRight="@dimen/_15sdp"
+                android:layout_marginBottom="@dimen/_20sdp"
+                android:text="Thanks for all ios apps"
+                android:fontFamily="@font/font"
+                android:layout_marginHorizontal="@dimen/_15sdp"
+                android:layout_marginVertical="@dimen/_20sdp" />
+            <RelativeLayout
+                android:id="@id/adsThank"
+                android:background="@drawable/button_selector"
+                android:focusable="true"
+                android:clickable="true"
+                android:layout_width="fill_parent"
+                android:layout_height="@dimen/_60sdp">
+                <ImageView
+                    android:id="@id/imgThanks"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:src="@drawable/ic_next"
+                    android:layout_centerVertical="true"
+                    android:layout_marginEnd="@dimen/_15sdp"
+                    android:layout_alignParentEnd="true" />
+                <TextView
+                    android:textSize="@dimen/_12sdp"
+                    android:textColor="@color/main_color"
+                    android:gravity="center"
+                    android:layout_width="@dimen/_85sdp"
+                    android:layout_height="@dimen/_15sdp"
+                    android:layout_marginTop="@dimen/_2sdp"
+                    android:text="Ad Sponsored"
+                    android:fontFamily="@font/font"
+                    android:layout_marginStart="@dimen/_15sdp"
+                    android:layout_alignParentEnd="true" />
+                <com.makeramen.roundedimageview.RoundedImageView
+                    android:id="@id/cardThanks"
+                    android:layout_width="@dimen/_40sdp"
+                    android:layout_height="@dimen/_40sdp"
+                    android:scaleType="fitXY"
+                    android:layout_centerVertical="true"
+                    android:layout_marginStart="@dimen/_15sdp"
+                    app:riv_corner_radius="@dimen/_8sdp" />
+                <TextView
+                    android:textSize="@dimen/_14sdp"
+                    android:textStyle="bold"
+                    android:textColor="#ffffffff"
+                    android:id="@id/tvThanks2"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Thanks NHStudio"
+                    android:maxLines="1"
+                    android:layout_centerVertical="true"
+                    android:fontFamily="@font/font"
+                    android:layout_marginStart="@dimen/_10sdp"
+                    android:layout_toStartOf="@id/imgThanks"
+                    android:layout_toEndOf="@id/cardThanks" />
+                <View
+                    android:id="@id/viewThank"
+                    android:background="#ff2c2c2e"
+                    android:layout_width="fill_parent"
+                    android:layout_height="0.5dip"
+                    android:layout_alignParentBottom="true" />
+                <View
+                    android:id="@id/viewThank1"
+                    android:background="#ff2c2c2e"
+                    android:layout_width="fill_parent"
+                    android:layout_height="0.5dip" />
+            </RelativeLayout>
+            <TextView
+                android:textSize="@dimen/_12sdp"
+                android:textColor="#ffffffff"
+                android:id="@id/tvThanks"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/_15sdp"
+                android:layout_marginTop="@dimen/_20sdp"
+                android:layout_marginRight="@dimen/_15sdp"
+                android:layout_marginBottom="@dimen/_20sdp"
+                android:text="@string/thanks_all_app"
+                android:fontFamily="@font/font"
+                android:layout_marginHorizontal="@dimen/_15sdp"
+                android:layout_marginVertical="@dimen/_20sdp" />
+            <RelativeLayout
+                android:id="@id/rate_app"
+                android:background="@drawable/button_selector"
+                android:focusable="true"
+                android:clickable="true"
+                android:layout_width="fill_parent"
+                android:layout_height="@dimen/_45sdp">
+                <TextView
+                    android:textSize="@dimen/_14sdp"
+                    android:textStyle="bold"
+                    android:textColor="@color/main_color"
+                    android:gravity="center"
+                    android:id="@id/tv_rate"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Rate 5 stars"
+                    android:layout_centerVertical="true"
+                    android:fontFamily="@font/font"
+                    android:layout_marginStart="@dimen/_15sdp" />
+                <View
+                    android:id="@id/view100A"
+                    android:background="#ff2c2c2e"
+                    android:layout_width="fill_parent"
+                    android:layout_height="0.5dip" />
+                <View
+                    android:id="@id/view10A"
+                    android:background="#ff2c2c2e"
+                    android:layout_width="fill_parent"
+                    android:layout_height="0.5dip"
+                    android:layout_alignParentBottom="true" />
+            </RelativeLayout>
+            <View
+                android:layout_width="fill_parent"
+                android:layout_height="@dimen/_65sdp" />
+        </LinearLayout>
+    </ScrollView>
+</RelativeLayout>
