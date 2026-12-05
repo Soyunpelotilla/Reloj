@@ -25,7 +25,7 @@ jobs:
 
       - name: Build APK
         run: |
-          apktool b "Reloj_v5.0.2(172)_src" -o reloj-mod.apk
+          apktool b . -o reloj-mod.apk
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
