@@ -1,0 +1,35 @@
+name: Build APK
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '17'
+
+      - name: Install apktool
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y apktool
+
+      - name: Build APK
+        run: |
+          apktool b "Reloj_v5.0.2(172)_src" -o reloj-mod.apk
+
+      - name: Upload APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: reloj-mod
+          path: reloj-mod.apk
+          retention-days: 30
